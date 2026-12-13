@@ -11,4 +11,6 @@ def multiply(a: int, b: int) -> int:
 def divide(a: float, b: float) -> float:
     """Return a divided by b."""
     # BUG: dividing by zero raises ZeroDivisionError instead of ValueError
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
     return a / b

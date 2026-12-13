@@ -11,4 +11,4 @@ def multiply(a: int, b: int) -> int:
 def first_n(items, n: int):
     """Return the first n items of a sequence."""
     # BUG: off-by-one, returns one item too many
-    return list(items)[: n + 1]
+    return list(items)[: n]
